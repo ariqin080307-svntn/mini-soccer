@@ -9,12 +9,6 @@ Website pemesanan lapangan minisoccer (Laravel 13 + MySQL + Bootstrap 5).
 5. `php artisan migrate --seed`
 6. `php artisan serve` lalu buka http://localhost:8000
 
-Login admin: **admin@minisoccer.test** / **admin123**
-
-## Cara cepat (Windows)
-
-Jalankan `jalankan.bat` (klik dua kali). Skrip akan memasang dependensi, menyiapkan database, menyalakan server localhost, lalu menyalakan Cloudflare Tunnel dan menampilkan URL publiknya. MySQL di XAMPP harus menyala dulu.
-
 ## Fitur
 
 - **Halaman publik:** beranda daftar lapangan, form pesan lapangan dengan estimasi total otomatis.
